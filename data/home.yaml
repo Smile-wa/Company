@@ -1,0 +1,41 @@
+slides:
+  - img: "images/hero.png"
+    kicker: "恒岳重工 · 建筑机械服务商"
+    title: "让每一台设备，都在工地上创造价值"
+    text: "挖掘机、装载机、压路机与塔机的销售、租赁和全生命周期维保，一支团队负责到底。"
+    url: "/services/"
+    button: "了解详情"
+about:
+  kicker: "ABOUT US"
+  title: "关于我们"
+  lead: "装备每一处正在生长的地方"
+  heading: "不只是卖设备，更是保证它一直干活"
+  body: "恒岳重工成立于 2009 年，从三台二手机器起步，如今管理着 1200 多台设备。我们把维修车间、备件仓和服务工程师建在业务前面，设备卖出或租出之后，我们仍然是最常出现在工地上的人。"
+  points:
+    - "自有服务工程师，市区 4 小时到场，外地 24 小时内抵达"
+    - "上海、成都两地备件仓，常用件当日发出"
+    - "每台设备建立可查询的健康档案，保养记录透明"
+    - "按工况配机型，不按库存推机型"
+  more: "了解更多 →"
+products:
+  kicker: "PRODUCTS & SERVICE"
+  title: "产品中心"
+  lead: "从设备到工况，四类能力一次配齐"
+  more: "查看详情 →"
+gallery:
+  kicker: "GALLERY"
+  title: "工作图集"
+  lead: "设备在现场的样子"
+  captions:
+    - "隧道内的设备配置"
+    - "港口塔机吊装作业"
+    - "设备日常点检"
+testimonials:
+  kicker: "CLIENTS"
+  title: "客户留言"
+  lead: "工地上的评价，比宣传册有分量"
+cta:
+  kicker: "GET IN TOUCH"
+  title: "告诉我们你的工况"
+  text: "机型选型、租赁周期还是维保方案？一次沟通就能得到清晰建议。"
+  primary: "联系设备顾问"

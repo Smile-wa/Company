@@ -1,0 +1,48 @@
+- group: general
+  question: "Where do you provide service?"
+  answer: >-
+    Our network centres on Shanghai and Chengdu, covering the Yangtze River Delta and Southwestern China, with projects accepted nationwide. Engineers can reach an out-of-town site within 24 hours.
+- group: general
+  question: "Are the rental machines yours?"
+  answer: >-
+    Of more than 1,200 machines, the vast majority are owned by us and a few models are jointly operated with long-term partners. Every machine passes the same 46-point inspection before leaving the yard.
+- group: general
+  question: "Are used machines reliable?"
+  answer: >-
+    Every used machine goes through a 128-point inspection covering the engine, hydraulics, undercarriage and hour record, with a written report. We would not recommend a machine whose report you cannot understand.
+- group: general
+  question: "Is an operator included with a rental?"
+  answer: >-
+    Optional. You can use your own operators, or we can supply certified operators and manage the roster. The quotation lists both options separately.
+- group: general
+  question: "How quickly can a breakdown be fixed?"
+  answer: >-
+    Within 4 hours in urban areas and 24 hours nationally. If a repair is expected to exceed the agreed time, we swap in a machine of the same class so your programme does not wait.
+- group: pricing
+  question: "How is rental priced?"
+  answer: >-
+    By day, by month or by volume of work. The quotation separates machine, transport and operator costs; servicing and breakdown cover are included in the machine rate.
+- group: pricing
+  question: "Can I pay for a machine in instalments?"
+  answer: >-
+    Yes. Payments can follow a quarterly or work-volume schedule, and the assessed value of your old machine can offset the deposit.
+- group: pricing
+  question: "Are there hidden fees?"
+  answer: >-
+    No. Mobilisation, demobilisation, service scope and overtime rules are all in the quotation. When a cost cannot be fixed in advance, we give you the formula rather than leaving it blank.
+- group: process
+  question: "How long from enquiry to site delivery?"
+  answer: >-
+    Standard machines can arrive in Shanghai the next day; fleet orders usually take 3–5 days. For out-of-town or special configurations we give a firm timetable after the survey.
+- group: process
+  question: "Do you visit the site first?"
+  answer: >-
+    For complex projects, always. We measure haul distance, cycle time, headroom and turning radius — the numbers that decide machine configuration more than the total earthwork volume.
+- group: contact
+  question: "What should I prepare for the first call?"
+  answer: >-
+    The site location, workload, preferred start date and a rough budget are enough. If you do not have drawings yet, we can work that out together.
+- group: contact
+  question: "Can I inspect a machine before deciding?"
+  answer: >-
+    Yes. We can arrange a yard visit to see the machine, review its service record, and test a used machine on site.

@@ -1,0 +1,11 @@
+{{- /* Return a data file for the current language. English files live in data/en/. */ -}}
+{{- $name := .name -}}
+{{- $data := index hugo.Data $name -}}
+{{- if eq site.Language.Lang "en" -}}
+  {{- with index hugo.Data "en" -}}
+    {{- with index . $name -}}
+      {{- $data = . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $data -}}

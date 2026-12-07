@@ -1,0 +1,44 @@
+- name: "Equipment rental"
+  price: "RMB 18,000"
+  unit: "per month, starting at"
+  text: >-
+    Excavators, loaders and paving equipment by day, month or project, including planned servicing and breakdown cover, with certified operators available.
+  features:
+    - "On site within 48 hours in the city"
+    - "46-point inspection before delivery"
+    - "Planned servicing and fault response"
+    - "Replacement machine when needed"
+    - "Fleet size adjusted at project milestones"
+  cta:
+    label: "Ask for a rental quote"
+    url: /en/contact/
+- name: "Machine purchase"
+  price: "From RMB 320,000"
+  unit: "depending on model"
+  text: >-
+    New machines and fully inspected used machines, with instalments, trade-in valuation and operator and servicing training at handover.
+  featured: true
+  badge: "Most enquired"
+  features:
+    - "Authorised dealer channel and warranty"
+    - "128-point report for used machines"
+    - "Trade-in value against the deposit"
+    - "Operator training and service schedule"
+    - "Two follow-up visits in the first month"
+  cta:
+    label: "Get a machine quote"
+    url: /en/contact/
+- name: "Annual service contract"
+  price: "RMB 6,800"
+  unit: "per month, per machine"
+  text: >-
+    A service schedule based on machine hours, a health record, 4-hour urban / 24-hour national response and priority access to common spare parts.
+  features:
+    - "Machine health record"
+    - "Hours-based service plan"
+    - "Priority shipping for common parts"
+    - "Fault response by severity"
+    - "Quarterly machine condition report"
+  cta:
+    label: "Learn about maintenance"
+    url: /en/contact/

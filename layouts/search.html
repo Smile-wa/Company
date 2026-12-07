@@ -1,0 +1,27 @@
+{{ define "main" }}
+{{ $en := eq site.Language.Lang "en" }}
+<section class="ref-page-head">
+  <div class="ref-container">
+    <span class="ref-kicker">SEARCH</span>
+    <h1>{{ if $en }}Site Search{{ else }}站内搜索{{ end }}</h1>
+    <p>{{ if $en }}Find equipment services.{{ else }}输入关键词，快速找到设备服务信息。{{ end }}</p>
+  </div>
+</section>
+<section class="ref-section">
+  <div class="ref-container">
+    <div class="ref-search-box">
+      <input id="ref-search-input" type="search" placeholder="{{ if $en }}Try: rental, hydraulic, crane{{ else }}输入关键词，如：租赁、液压、塔机{{ end }}" aria-label="{{ if $en }}Search keywords{{ else }}搜索关键词{{ end }}" />
+    </div>
+    <div class="ref-search-results">
+      {{ range site.RegularPages }}
+      {{ if and (ne .RelPermalink "/search/") (ne .RelPermalink "/en/search/") }}
+      <a href="{{ .RelPermalink }}" data-search-item="{{ .Title }} {{ .Summary | plainify }} {{ .Params.description }}">
+        <strong>{{ .Title }}</strong>
+        <small>{{ .Section }} · {{ .Date.Format "2006-01-02" }}</small>
+      </a>
+      {{ end }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

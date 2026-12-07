@@ -1,0 +1,132 @@
+{{ define "main" }}
+{{ $en := eq site.Language.Lang "en" }}
+{{ $p := cond $en "/en" "" }}
+{{ $t := partial "lang-data.html" (dict "name" "home") }}
+{{ $testimonials := partial "lang-data.html" (dict "name" "testimonials") }}
+
+<section class="ref-hero" aria-label="{{ if $en }}Featured{{ else }}焦点图{{ end }}">
+  <div class="ref-slides">
+    {{ range $i, $s := $t.slides }}
+    {{ $img := resources.Get $s.img }}
+    <div class="ref-slide{{ if eq $i 0 }} is-active{{ end }}">
+      <img src="{{ $img.RelPermalink }}" alt="{{ $s.title }}" />
+      <div class="ref-slide-shade"></div>
+      <div class="ref-container ref-slide-inner">
+        <div class="ref-slide-caption">
+          <span class="ref-slide-kicker">{{ $s.kicker }}</span>
+          <h1>{{ $s.title }}</h1>
+          <p>{{ $s.text }}</p>
+          <a class="ref-btn" href="{{ $s.url }}">{{ $s.button }}</a>
+        </div>
+      </div>
+    </div>
+    {{ end }}
+  </div>
+  <div class="ref-slide-indicators">
+    {{ range $i, $s := $t.slides }}<button type="button" data-slide="{{ $i }}" class="{{ if eq $i 0 }}is-active{{ end }}" aria-label="Slide {{ add $i 1 }}"></button>{{ end }}
+  </div>
+  <button class="ref-slide-arrow ref-slide-prev" type="button" aria-label="Previous">‹</button>
+  <button class="ref-slide-arrow ref-slide-next" type="button" aria-label="Next">›</button>
+</section>
+
+<section class="ref-section ref-about" id="about">
+  <div class="ref-container">
+    <div class="ref-section-head">
+      <span class="ref-kicker">{{ $t.about.kicker }}</span>
+      <h2>{{ $t.about.title }}</h2>
+      <div class="ref-rule"></div>
+      <p>{{ $t.about.lead }}</p>
+    </div>
+    <div class="ref-about-grid">
+      {{ $aboutImg := resources.Get "images/about-studio.png" }}
+      <div class="ref-about-img"><img src="{{ $aboutImg.RelPermalink }}" alt="{{ $t.about.heading }}" /></div>
+      <div class="ref-about-text">
+        <h3>{{ $t.about.heading }}</h3>
+        <p>{{ $t.about.body }}</p>
+        <ul class="ref-check-list">
+          {{ range $t.about.points }}<li>{{ . }}</li>{{ end }}
+        </ul>
+        <a class="ref-link-more" href="{{ $p }}/about/">{{ $t.about.more }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ref-section ref-alt" id="products">
+  <div class="ref-container">
+    <div class="ref-section-head">
+      <span class="ref-kicker">{{ $t.products.kicker }}</span>
+      <h2>{{ $t.products.title }}</h2>
+      <div class="ref-rule"></div>
+      <p>{{ $t.products.lead }}</p>
+    </div>
+    <div class="ref-card-grid ref-grid-4">
+      {{ $services := site.GetPage "section" "services" }}
+      {{ range $services.Pages }}
+      {{ $img := resources.Get (default "images/hero.png" .Params.image) }}
+      <article class="ref-card">
+        <a class="ref-card-img" href="{{ .RelPermalink }}"><img src="{{ $img.RelPermalink }}" alt="{{ default .Title .Params.imageAlt }}" /></a>
+        <div class="ref-card-body">
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p>{{ .Summary | plainify | truncate 76 "…" }}</p>
+          <a class="ref-card-more" href="{{ .RelPermalink }}">{{ $t.products.more }}</a>
+        </div>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="ref-section" id="gallery">
+  <div class="ref-container">
+    <div class="ref-section-head">
+      <span class="ref-kicker">{{ $t.gallery.kicker }}</span>
+      <h2>{{ $t.gallery.title }}</h2>
+      <div class="ref-rule"></div>
+      <p>{{ $t.gallery.lead }}</p>
+    </div>
+    <div class="ref-gallery-grid">
+      {{ range $i, $name := slice "images/gallery-a.png" "images/gallery-b.png" "images/gallery-c.png" }}
+      {{ $img := resources.Get $name }}
+      <figure class="ref-gallery-item">
+        <img src="{{ $img.RelPermalink }}" alt="{{ index $t.gallery.captions $i }}" />
+        <figcaption>{{ index $t.gallery.captions $i }}</figcaption>
+      </figure>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="ref-section ref-alt" id="testimonials">
+  <div class="ref-container">
+    <div class="ref-section-head">
+      <span class="ref-kicker">{{ $t.testimonials.kicker }}</span>
+      <h2>{{ $t.testimonials.title }}</h2>
+      <div class="ref-rule"></div>
+      <p>{{ $t.testimonials.lead }}</p>
+    </div>
+    <div class="ref-quote-grid">
+      {{ range first 3 $testimonials }}
+      <blockquote class="ref-quote">
+        <span class="ref-quote-mark">“</span>
+        <p>{{ .quote }}</p>
+        <footer><strong>{{ .name }}</strong><span>{{ .role }} · {{ .company }}</span></footer>
+      </blockquote>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="ref-cta-banner">
+  <div class="ref-container ref-cta-inner">
+    <div>
+      <span class="ref-slide-kicker">{{ $t.cta.kicker }}</span>
+      <h2>{{ $t.cta.title }}</h2>
+      <p>{{ $t.cta.text }}</p>
+    </div>
+    <div class="ref-cta-actions">
+      <a class="ref-btn ref-btn-light" href="{{ $p }}/contact/">{{ $t.cta.primary }}</a>
+    </div>
+  </div>
+</section>
+{{ end }}

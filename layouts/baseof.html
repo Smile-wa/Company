@@ -1,0 +1,118 @@
+{{ $en := eq site.Language.Lang "en" }}<!DOCTYPE html>
+<html lang="{{ or site.Language.Lang "zh-CN" }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ if .IsHome }}{{ if $en }}{{ site.Params.companyName }}{{ else }}{{ site.Title }}{{ end }}{{ else }}{{ .Title }} · {{ if $en }}{{ site.Params.companyName }}{{ else }}{{ site.Title }}{{ end }}{{ end }}</title>
+    <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}" />
+    {{ partial "head/favicon.html" . }}
+    {{ partial "head/css.html" . }}
+    <link rel="stylesheet" href="/css/reference.css" />
+  </head>
+  <body class="ref-body">
+    <header class="ref-header">
+      <div class="ref-container ref-nav-wrap">
+        <a class="ref-logo" href="{{ if $en }}/en/{{ else }}/{{ end }}" aria-label="{{ if $en }}Hengyue Heavy Machinery{{ else }}恒岳重工首页{{ end }}">
+          <span class="ref-logo-mark">HY</span>
+          <span class="ref-logo-text">{{ if $en }}Hengyue<span> Heavy</span>{{ else }}恒岳<span>重工</span>{{ end }}</span>
+        </a>
+
+        <button class="ref-nav-toggle" type="button" aria-label="{{ if $en }}Toggle navigation{{ else }}展开导航{{ end }}" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="ref-nav" aria-label="{{ if $en }}Primary{{ else }}主导航{{ end }}">
+          {{ if $en }}
+          <a class="ref-nav-link{{ if .IsHome }} is-active{{ end }}" href="/en/">Home</a>
+          <a class="ref-nav-link" href="/en/about/">About</a>
+          <div class="ref-nav-item">
+            <a class="ref-nav-link" href="/en/services/">Products &amp; Services <i class="caret"></i></a>
+            <div class="ref-dropdown">
+              <a href="/en/services/equipment-sales/">Equipment sales</a>
+              <a href="/en/services/equipment-rental/">Equipment rental</a>
+              <a href="/en/services/maintenance-parts/">Maintenance &amp; parts</a>
+              <a href="/en/services/solutions/">Jobsite solutions</a>
+            </div>
+          </div>
+          <a class="ref-nav-link" href="/en/contact/">Contact</a>
+          {{ else }}
+          <a class="ref-nav-link{{ if .IsHome }} is-active{{ end }}" href="/">首页</a>
+          <a class="ref-nav-link" href="/about/">关于恒岳</a>
+          <div class="ref-nav-item">
+            <a class="ref-nav-link" href="/services/">产品与服务 <i class="caret"></i></a>
+            <div class="ref-dropdown">
+              <a href="/services/equipment-sales/">设备销售</a>
+              <a href="/services/equipment-rental/">设备租赁</a>
+              <a href="/services/maintenance-parts/">维保与配件</a>
+              <a href="/services/solutions/">施工解决方案</a>
+            </div>
+          </div>
+          <a class="ref-nav-link" href="/contact/">联系我们</a>
+          {{ end }}
+        </nav>
+
+        <div class="ref-nav-tools">
+          <a class="ref-search-btn" href="{{ if $en }}/en/search/{{ else }}/search/{{ end }}" aria-label="{{ if $en }}Search{{ else }}站内搜索{{ end }}">⌕</a>
+          <div class="ref-lang-switch">
+            {{ if $en }}
+            {{ $zhURL := "/" }}
+            {{ range .Translations }}{{ if eq .Language.Lang "zh-cn" }}{{ $zhURL = .RelPermalink }}{{ end }}{{ end }}
+            <a href="{{ $zhURL }}">中文</a><span class="ref-lang">EN</span>
+            {{ else }}
+            {{ $enURL := "/en/" }}
+            {{ range .Translations }}{{ if eq .Language.Lang "en" }}{{ $enURL = .RelPermalink }}{{ end }}{{ end }}
+            <span class="ref-lang">中文</span><a href="{{ $enURL }}">EN</a>
+            {{ end }}
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="ref-main">
+      {{ block "main" . }}{{ end }}
+    </main>
+
+    <footer class="ref-footer">
+      <div class="ref-container">
+        <div class="ref-footer-grid">
+          <div class="ref-footer-col ref-footer-about">
+            <h3>{{ if $en }}About Hengyue{{ else }}关于恒岳{{ end }}</h3>
+            <p>{{ site.Params.footer.text }}</p>
+            <p class="ref-footer-note">{{ site.Params.footer.note }}</p>
+          </div>
+          <div class="ref-footer-col">
+            <h3>{{ if $en }}Products &amp; Services{{ else }}产品中心{{ end }}</h3>
+            {{ if $en }}
+            <a href="/en/services/equipment-sales/">Equipment sales</a>
+            <a href="/en/services/equipment-rental/">Equipment rental</a>
+            <a href="/en/services/maintenance-parts/">Maintenance &amp; parts</a>
+            <a href="/en/services/solutions/">Jobsite solutions</a>
+            {{ else }}
+            <a href="/services/equipment-sales/">设备销售</a>
+            <a href="/services/equipment-rental/">设备租赁</a>
+            <a href="/services/maintenance-parts/">维保与配件</a>
+            <a href="/services/solutions/">施工解决方案</a>
+            {{ end }}
+          </div>
+          <div class="ref-footer-col">
+            <h3>{{ if $en }}Contact{{ else }}联系我们{{ end }}</h3>
+            <p>{{ if $en }}Address{{ else }}地址{{ end }}：{{ site.Params.address.street }}，{{ site.Params.address.city }} {{ site.Params.address.postalCode }}</p>
+            <p>{{ if $en }}Phone{{ else }}电话{{ end }}：<a href="tel:{{ site.Params.phoneHref }}">{{ site.Params.phone }}</a></p>
+            <p>{{ if $en }}Email{{ else }}邮箱{{ end }}：<a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+            <p>{{ if $en }}Hours{{ else }}工作时间{{ end }}：{{ site.Params.openingHours }}</p>
+          </div>
+        </div>
+        <div class="ref-footer-bottom">
+          <span>© {{ now.Year }} {{ site.Params.companyName }} {{ if $en }}All rights reserved.{{ else }}版权所有{{ end }}</span>
+          <span>
+            <a href="{{ if $en }}/en/legal/privacy/{{ else }}/legal/privacy/{{ end }}">{{ if $en }}Privacy{{ else }}隐私政策{{ end }}</a> ·
+            <a href="{{ if $en }}/en/legal/imprint/{{ else }}/legal/imprint/{{ end }}">{{ if $en }}Legal notice{{ else }}法律声明{{ end }}</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <a class="ref-back-top" href="#main" aria-label="{{ if $en }}Back to top{{ else }}返回顶部{{ end }}">↑</a>
+    <script src="/js/reference.js"></script>
+  </body>
+</html>

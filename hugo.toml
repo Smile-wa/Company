@@ -1,0 +1,273 @@
+# ---------------------------------------------------------------------------
+# 恒岳重工 · 建筑机械企业官网
+# 主题：hugo-theme-pico-corp
+# 构建：hugo.exe（在本文件所在目录运行 hugo --gc --cleanDestinationDir）
+# 部署前请把 baseURL 改成真实域名。
+# ---------------------------------------------------------------------------
+
+baseURL = '/'
+title = '恒岳重工'
+theme = 'hugo-theme-pico-corp'
+defaultContentLanguage = 'zh-cn'
+locale = 'zh-CN'
+timeZone = 'Asia/Shanghai'
+
+enableRobotsTXT = true
+summaryLength = 22
+capitalizeListTitles = false
+
+[pagination]
+  pagerSize = 6
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+[minify]
+  minifyOutput = true
+
+[imaging]
+  resampleFilter = 'Lanczos'
+  [imaging.jpeg]
+    quality = 80
+  [imaging.webp]
+    quality = 80
+    hint = 'photo'
+  [imaging.avif]
+    quality = 80
+    hint = 'photo'
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = false
+  [markup.highlight]
+    noClasses = false
+    lineNumbersInTable = false
+    tabWidth = 2
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[services]
+  [services.rss]
+    limit = 20
+
+# ---------------------------------------------------------------------------
+# 导航
+# ---------------------------------------------------------------------------
+
+[[menu.main]]
+  name = '产品与服务'
+  pageRef = '/services'
+  weight = 10
+[[menu.main]]
+  name = '关于我们'
+  pageRef = '/about'
+  weight = 30
+[[menu.main]]
+  name = '联系我们'
+  pageRef = '/contact'
+  weight = 50
+
+[[menu.footer]]
+  name = '设备销售'
+  pageRef = '/services/equipment-sales'
+  weight = 10
+  [menu.footer.params]
+    group = '产品与服务'
+[[menu.footer]]
+  name = '设备租赁'
+  pageRef = '/services/equipment-rental'
+  weight = 20
+  [menu.footer.params]
+    group = '产品与服务'
+[[menu.footer]]
+  name = '维保与配件'
+  pageRef = '/services/maintenance-parts'
+  weight = 30
+  [menu.footer.params]
+    group = '产品与服务'
+[[menu.footer]]
+  name = '施工解决方案'
+  pageRef = '/services/solutions'
+  weight = 40
+  [menu.footer.params]
+    group = '产品与服务'
+[[menu.footer]]
+  name = '关于我们'
+  pageRef = '/about'
+  weight = 50
+  [menu.footer.params]
+    group = '公司'
+[[menu.footer]]
+  name = '联系我们'
+  pageRef = '/contact'
+  weight = 80
+  [menu.footer.params]
+    group = '公司'
+
+[[menu.legal]]
+  name = '隐私政策'
+  pageRef = '/legal/privacy'
+  weight = 10
+[[menu.legal]]
+  name = '法律声明'
+  pageRef = '/legal/imprint'
+  weight = 20
+
+# ---------------------------------------------------------------------------
+# 主题参数
+# ---------------------------------------------------------------------------
+
+[params]
+  description = '恒岳重工专注于挖掘机、装载机、压路机、塔式起重机等建筑机械的销售、租赁与全生命周期服务，为基建、市政与矿山客户提供可靠的设备解决方案。'
+  companyName = '恒岳重工'
+  legalName = '恒岳工程机械有限公司'
+  tagline = '装备每一处正在生长的地方'
+  founded = 2009
+  email = 'sales@hengyue-machinery.example'
+  phone = '+86 21 5877 9000'
+  phoneHref = '+862158779000'
+  vatId = '91310115MA1HXXXXXX'
+  openingHours = '周一至周六 08:00–18:00（北京时间）'
+  dateFormat = '2006年1月2日'
+
+  primaryColor = '#5166d8'
+  primaryColorDark = '#8b99f0'
+  radius = '0.25rem'
+  headingFont = 'sans'
+  logo = ''
+  logoDark = ''
+  favicon = '/favicon.svg'
+  appleTouchIcon = '/apple-touch-icon.png'
+  ogImage = 'images/og-default.png'
+
+  defaultScheme = 'system'
+  showSchemeToggle = true
+  showBreadcrumbs = true
+  showReadingTime = true
+  showRelated = true
+
+  [params.navCta]
+    label = '获取设备报价'
+    url = '/contact/'
+
+  [params.address]
+    street = '川沙路 168 号'
+    postalCode = '201210'
+    city = '上海'
+    region = '上海'
+    country = '中国'
+    countryCode = 'CN'
+    mapURL = 'https://www.openstreetmap.org/search?query=Shanghai'
+
+  [params.announcement]
+    enabled = false
+    text = '春季设备租赁季：全系列挖掘机租赁享 8 折，含首月保养。'
+    linkLabel = '咨询设备顾问'
+    linkURL = '/contact/'
+
+  [params.cta]
+    eyebrow = '下一步'
+    title = '告诉我们你的工况'
+    text = '机型选型、租赁周期还是维保方案？一次沟通就能得到清晰建议，并提供书面报价。'
+    primaryLabel = '联系设备顾问'
+    primaryURL = '/contact/'
+
+  [params.footer]
+    text = '从土方到路面，从设备销售到全生命周期维保。十六年只做一件事：让设备在现场可靠运转。'
+    note = '本站为演示站点，图片为示意素材，客户名称与数据仅作展示，正式发布前请替换。'
+
+  [params.seo]
+    titleSeparator = '·'
+    twitterSite = ''
+    twitterCreator = ''
+    organizationType = 'Corporation'
+
+  [params.analytics]
+    plausibleDomain = ''
+    googleAnalyticsID = ''
+
+  [params.contactForm]
+    action = ''
+    method = 'POST'
+    netlify = false
+    successMessage = '已收到，设备顾问会在一个工作日内与你联系。'
+
+  [[params.social]]
+    name = '销售邮箱'
+    icon = 'mail'
+    url = 'mailto:sales@hengyue-machinery.example'
+  [[params.social]]
+    name = '联系电话'
+    icon = 'phone'
+    url = 'tel:+862158779000'
+  [[params.social]]
+    name = 'RSS'
+    icon = 'rss'
+    url = '/index.xml'
+
+# ---------------------------------------------------------------------------
+# 多语言：中文（默认） / English
+# ---------------------------------------------------------------------------
+
+[languages]
+  [languages.zh-cn]
+    label = '中文'
+    weight = 1
+    contentDir = 'content/zh'
+
+  [languages.en]
+    label = 'English'
+    weight = 2
+    locale = 'en-US'
+    contentDir = 'content/en'
+    timeZone = 'Asia/Shanghai'
+    [languages.en.params]
+      description = 'Hengyue Heavy Machinery supplies excavators, wheel loaders, rollers and tower cranes, with sales, rental, maintenance and jobsite solutions for infrastructure contractors.'
+      companyName = 'Hengyue Heavy Machinery'
+      legalName = 'Hengyue Construction Machinery Co., Ltd.'
+      tagline = 'Equipping every place that is growing'
+      email = 'sales@hengyue-machinery.example'
+      phone = '+86 21 5877 9000'
+      phoneHref = '+862158779000'
+      openingHours = 'Mon–Sat 08:00–18:00 (Beijing time)'
+      [languages.en.params.address]
+        street = '168 Chuansha Road'
+        postalCode = '201210'
+        city = 'Shanghai'
+        region = 'Shanghai'
+        country = 'China'
+        countryCode = 'CN'
+        mapURL = 'https://www.openstreetmap.org/search?query=Shanghai'
+      [languages.en.params.navCta]
+        label = 'Get a quote'
+        url = '/en/contact/'
+      [languages.en.params.announcement]
+        enabled = false
+      [languages.en.params.cta]
+        eyebrow = 'Next step'
+        title = 'Tell us about your jobsite'
+        text = 'Machine selection, rental terms or maintenance planning? One conversation gives you a clear answer and a written quote.'
+        primaryLabel = 'Talk to an advisor'
+        primaryURL = '/en/contact/'
+        secondaryLabel = 'See our projects'
+        secondaryURL = '/en/work/'
+      [languages.en.params.footer]
+        text = 'From earthmoving to road paving, from equipment sales to full lifecycle maintenance. Sixteen years focused on one thing: keeping machines running on site.'
+        note = 'This is a demo site. Images and project data are for illustration only.'
+      [languages.en.params.seo]
+        titleSeparator = '·'
+        organizationType = 'Corporation'
+      [[languages.en.params.social]]
+        name = 'Sales email'
+        icon = 'mail'
+        url = 'mailto:sales@hengyue-machinery.example'
+      [[languages.en.params.social]]
+        name = 'Phone'
+        icon = 'phone'
+        url = 'tel:+862158779000'
+      [[languages.en.params.social]]
+        name = 'RSS'
+        icon = 'rss'
+        url = '/en/index.xml'

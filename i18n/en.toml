@@ -1,0 +1,11 @@
+# 站点自定义文案（英文），其余键沿用主题的 i18n/en.toml
+
+startProject = "Get a quote"
+getInTouch = "Talk to an advisor"
+caseStudies = "Projects"
+relatedProjects = "More projects"
+formMessage = "What equipment do you need?"
+formMessageHint = "Tell us the jobsite, schedule and quantity — that is enough."
+discipline = "Equipment category"
+technologies = "Equipment & configuration"
+toolsWeUse = "Main equipment & systems"

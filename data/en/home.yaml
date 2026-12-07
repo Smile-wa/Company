@@ -1,0 +1,41 @@
+slides:
+  - img: "images/hero.png"
+    kicker: "HENGYUE · CONSTRUCTION MACHINERY"
+    title: "Every machine earns its place on site"
+    text: "Excavators, wheel loaders, rollers and tower cranes — sales, rental and full lifecycle maintenance from one team."
+    url: "/en/services/"
+    button: "Learn more"
+about:
+  kicker: "ABOUT US"
+  title: "About Hengyue"
+  lead: "Equipping every place that is growing"
+  heading: "We don't just sell machines. We keep them working."
+  body: "Founded in 2009 with three used excavators, Hengyue now manages more than 1,200 machines. We built our own workshops, spare-parts warehouses and service team before building our sales force. Long after a machine is delivered, we are still the people you see on site."
+  points:
+    - "In-house engineers — 4 hours on site in the city, 24 hours nationwide"
+    - "Two spare-parts warehouses, with common parts shipped the same day"
+    - "A searchable health record for every machine"
+    - "Matched to the job, not to whatever is in stock"
+  more: "Learn more →"
+products:
+  kicker: "PRODUCTS & SERVICE"
+  title: "Products & Services"
+  lead: "Four capabilities, one team across the machine's whole life"
+  more: "View details →"
+gallery:
+  kicker: "GALLERY"
+  title: "On Site"
+  lead: "Our machines where they belong"
+  captions:
+    - "Equipment configured for a tunnel heading"
+    - "Tower cranes at a port expansion"
+    - "Routine machine inspection"
+testimonials:
+  kicker: "CLIENTS"
+  title: "Client Voices"
+  lead: "A site manager's review counts more than a brochure"
+cta:
+  kicker: "GET IN TOUCH"
+  title: "Tell us about your jobsite"
+  text: "Machine selection, rental terms or maintenance planning? One conversation gives you a clear answer."
+  primary: "Talk to an advisor"
