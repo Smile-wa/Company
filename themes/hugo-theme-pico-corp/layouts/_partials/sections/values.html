@@ -1,7 +1,7 @@
 {{- /* Values grid. cfg: eyebrow, title, lead, tone, data (default "values").
        Each entry: { title, text, icon } */ -}}
 {{- $cfg := .cfg -}}
-{{- $items := $cfg.items | default (index hugo.Data ($cfg.data | default "values")) -}}
+{{- $items := $cfg.items | default (index site.Data ($cfg.data | default "values")) -}}
 {{- with $items -}}
   <section class="{{ partial "utils/section-class.html" $cfg }}">
     <div class="container">

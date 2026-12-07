@@ -3,7 +3,7 @@
   cfg: eyebrow, title, lead, tone, limit, group (filter by data entry group),
        data (default "faq"). Each entry: { question, answer, group } */ -}}
 {{- $cfg := .cfg -}}
-{{- $items := $cfg.items | default (index hugo.Data ($cfg.data | default "faq")) -}}
+{{- $items := $cfg.items | default (index site.Data ($cfg.data | default "faq")) -}}
 {{- with $cfg.group -}}
   {{- $items = where $items "group" . -}}
 {{- end -}}

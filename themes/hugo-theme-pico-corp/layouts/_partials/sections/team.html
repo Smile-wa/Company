@@ -1,6 +1,6 @@
 {{- /* Team grid. cfg: eyebrow, title, lead, tone, limit, data (default "team"). */ -}}
 {{- $cfg := .cfg -}}
-{{- $items := $cfg.items | default (index hugo.Data ($cfg.data | default "team")) -}}
+{{- $items := $cfg.items | default (index site.Data ($cfg.data | default "team")) -}}
 {{- with $cfg.limit }}{{ $items = first . $items }}{{ end -}}
 {{- with $items -}}
   <section class="{{ partial "utils/section-class.html" $cfg }}">

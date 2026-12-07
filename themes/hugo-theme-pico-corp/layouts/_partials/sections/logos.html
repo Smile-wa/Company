@@ -2,7 +2,7 @@
        Each data entry: { name, logo (optional) } — with no logo the client
        name is set as a wordmark, which keeps the demo free of fake brands. */ -}}
 {{- $cfg := .cfg -}}
-{{- $items := $cfg.items | default (index hugo.Data ($cfg.data | default "clients")) -}}
+{{- $items := $cfg.items | default (index site.Data ($cfg.data | default "clients")) -}}
 {{- with $items -}}
   <section class="{{ partial "utils/section-class.html" (merge $cfg (dict "tight" true)) }}">
     <div class="container">

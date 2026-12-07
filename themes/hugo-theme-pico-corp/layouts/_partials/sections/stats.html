@@ -1,7 +1,7 @@
 {{- /* Statistics band. cfg: eyebrow, title, lead, tone, data (default "stats").
        Each entry: { value, label } */ -}}
 {{- $cfg := .cfg -}}
-{{- $items := $cfg.items | default (index hugo.Data ($cfg.data | default "stats")) -}}
+{{- $items := $cfg.items | default (index site.Data ($cfg.data | default "stats")) -}}
 {{- with $items -}}
   <section class="{{ partial "utils/section-class.html" $cfg }}">
     <div class="container">

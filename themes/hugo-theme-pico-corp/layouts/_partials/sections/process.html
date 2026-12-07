@@ -1,7 +1,7 @@
 {{- /* Process steps. cfg: eyebrow, title, lead, tone, data (default "process").
        Each entry: { title, text, duration } */ -}}
 {{- $cfg := .cfg -}}
-{{- $items := $cfg.items | default (index hugo.Data ($cfg.data | default "process")) -}}
+{{- $items := $cfg.items | default (index site.Data ($cfg.data | default "process")) -}}
 {{- with $items -}}
   <section class="{{ partial "utils/section-class.html" $cfg }}">
     <div class="container">

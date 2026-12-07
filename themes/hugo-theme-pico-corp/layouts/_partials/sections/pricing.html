@@ -2,7 +2,7 @@
        data (default "pricing"). Each entry:
        { name, price, unit, text, featured, badge, features [], cta { label, url } } */ -}}
 {{- $cfg := .cfg -}}
-{{- $items := $cfg.items | default (index hugo.Data ($cfg.data | default "pricing")) -}}
+{{- $items := $cfg.items | default (index site.Data ($cfg.data | default "pricing")) -}}
 {{- with $items -}}
   <section class="{{ partial "utils/section-class.html" $cfg }}">
     <div class="container">

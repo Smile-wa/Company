@@ -46,7 +46,7 @@
           {{ with .Params.author }}
             <div class="case-sidebar">
               <h2 class="case-sidebar__heading">{{ i18n "author" }}</h2>
-              {{ $author := index (hugo.Data.authors | default dict) . }}
+              {{ $author := index (site.Data.authors | default dict) . }}
               <div class="author">
                 {{ with $author }}
                   {{ with .image }}

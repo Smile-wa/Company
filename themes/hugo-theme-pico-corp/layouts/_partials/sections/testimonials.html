@@ -2,7 +2,7 @@
        the first quote larger), data (default "testimonials").
        Each entry: { quote, name, role, company } */ -}}
 {{- $cfg := .cfg -}}
-{{- $items := $cfg.items | default (index hugo.Data ($cfg.data | default "testimonials")) -}}
+{{- $items := $cfg.items | default (index site.Data ($cfg.data | default "testimonials")) -}}
 {{- with $cfg.limit }}{{ $items = first . $items }}{{ end -}}
 {{- with $items -}}
   <section class="{{ partial "utils/section-class.html" $cfg }}">
