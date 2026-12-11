@@ -122,12 +122,12 @@ capitalizeListTitles = false
 [params]
   description = '鼎盛达机械专注于砖机生产、销售与安装，以及配套耗材的生产和销售，为制砖企业提供整线配置与持续服务。'
   companyName = '鼎盛达机械'
-  legalName = '鼎盛达机械有限公司'
+  legalName = '沂南县鼎盛达机械有限公司'
   tagline = '装备每一处正在生长的地方'
   founded = 2009
-  email = 'sales@dingshengda-machinery.example'
-  phone = '+86 21 5877 9000'
-  phoneHref = '+862158779000'
+  email = 'liujw@dingshengdamachinery.com'
+  phone = '+86 158 6393 5779'
+  phoneHref = '+8615863935779'
   vatId = '91310115MA1HXXXXXX'
   openingHours = '周一至周六 08:00–18:00（北京时间）'
   dateFormat = '2006年1月2日'
@@ -153,13 +153,13 @@ capitalizeListTitles = false
     url = '/contact/'
 
   [params.address]
-    street = '川沙路 168 号'
-    postalCode = '201210'
-    city = '上海'
-    region = '上海'
+    street = '山东省临沂市沂南县大庄镇西南庄村委东北340米'
+    postalCode = '276305'
+    city = '临沂'
+    region = '山东'
     country = '中国'
     countryCode = 'CN'
-    mapURL = 'https://www.openstreetmap.org/search?query=Shanghai'
+    mapURL = 'https://www.openstreetmap.org/search?query=Linyi%20Shandong'
 
   [params.announcement]
     enabled = false
@@ -199,11 +199,11 @@ capitalizeListTitles = false
   [[params.social]]
     name = '销售邮箱'
     icon = 'mail'
-    url = 'mailto:sales@dingshengda-machinery.example'
+    url = 'mailto:liujw@dingshengdamachinery.com'
   [[params.social]]
     name = '联系电话'
     icon = 'phone'
-    url = 'tel:+862158779000'
+    url = 'tel:+8615863935779'
   [[params.social]]
     name = 'RSS'
     icon = 'rss'
@@ -228,20 +228,20 @@ capitalizeListTitles = false
     [languages.en.params]
       description = 'Dingshengda Machinery produces and sells brick machines, provides installation services, and supplies the consumables that keep brick production lines running.'
       companyName = 'Dingshengda Machinery'
-      legalName = 'Dingshengda Machinery Co., Ltd.'
+      legalName = 'Yinan Dingshengda Machinery Co., Ltd.'
       tagline = 'Equipping every place that is growing'
-      email = 'sales@dingshengda-machinery.example'
-      phone = '+86 21 5877 9000'
-      phoneHref = '+862158779000'
+      email = 'liujw@dingshengdamachinery.com'
+      phone = '+86 158 6393 5779'
+      phoneHref = '+8615863935779'
       openingHours = 'Mon–Sat 08:00–18:00 (Beijing time)'
       [languages.en.params.address]
-        street = '168 Chuansha Road'
-        postalCode = '201210'
-        city = 'Shanghai'
-        region = 'Shanghai'
+        street = '340 m NE of Southwest Village Committee, Dazhuang Town, Yinan County, Linyi, Shandong'
+        postalCode = '276305'
+        city = 'Linyi'
+        region = 'Shandong'
         country = 'China'
         countryCode = 'CN'
-        mapURL = 'https://www.openstreetmap.org/search?query=Shanghai'
+        mapURL = 'https://www.openstreetmap.org/search?query=Linyi%20Shandong'
       [languages.en.params.navCta]
         label = 'Get a quote'
         url = '/en/contact/'
@@ -265,11 +265,11 @@ capitalizeListTitles = false
       [[languages.en.params.social]]
         name = 'Sales email'
         icon = 'mail'
-        url = 'mailto:sales@dingshengda-machinery.example'
+        url = 'mailto:liujw@dingshengdamachinery.com'
       [[languages.en.params.social]]
         name = 'Phone'
         icon = 'phone'
-        url = 'tel:+862158779000'
+        url = 'tel:+8615863935779'
       [[languages.en.params.social]]
         name = 'RSS'
         icon = 'rss'

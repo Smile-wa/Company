@@ -95,10 +95,11 @@
           </div>
           <div class="ref-footer-col">
             <h3>{{ if $en }}Contact{{ else }}联系我们{{ end }}</h3>
-            <p>{{ if $en }}Address{{ else }}地址{{ end }}：{{ site.Params.address.street }}，{{ site.Params.address.city }} {{ site.Params.address.postalCode }}</p>
-            <p>{{ if $en }}Phone{{ else }}电话{{ end }}：<a href="tel:{{ site.Params.phoneHref }}">{{ site.Params.phone }}</a></p>
+            <p>{{ site.Params.legalName }}</p>
+            <p>{{ if $en }}Address{{ else }}地址{{ end }}：{{ site.Params.address.street }}</p>
+            <p>{{ if $en }}Postal code{{ else }}邮编{{ end }}：{{ site.Params.address.postalCode }}</p>
             <p>{{ if $en }}Email{{ else }}邮箱{{ end }}：<a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
-            <p>{{ if $en }}Hours{{ else }}工作时间{{ end }}：{{ site.Params.openingHours }}</p>
+            <p>{{ if $en }}Phone{{ else }}电话{{ end }}：<a href="tel:{{ site.Params.phoneHref }}">{{ site.Params.phone }}</a></p>
           </div>
         </div>
         <div class="ref-footer-bottom">

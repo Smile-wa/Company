@@ -9,10 +9,10 @@ breadcrumbs: true
 
 ## Company
 
-Dingshengda Machinery Co., Ltd.  
-168 Chuansha Road, Pudong, Shanghai 201210, China  
-Email: sales@dingshengda-machinery.example  
-Phone: +86 21 5877 9000
+Yinan Dingshengda Machinery Co., Ltd.  
+340 m northeast of the Southwest Village Committee, Dazhuang Town, Yinan County, Linyi, Shandong 276305, China  
+Email: liujw@dingshengdamachinery.com  
+Phone: +86 158 6393 5779
 
 ## Responsibility
 

@@ -9,11 +9,11 @@ breadcrumbs: true
 
 ## 运营主体
 
-鼎盛达机械有限公司  
-地址：上海市浦东新区川沙路 168 号  
-邮编：201210  
-邮箱：sales@dingshengda-machinery.example  
-电话：+86 21 5877 9000
+沂南县鼎盛达机械有限公司  
+地址：山东省临沂市沂南县大庄镇西南庄村委东北340米  
+邮编：276305  
+邮箱：liujw@dingshengdamachinery.com  
+电话：+86 158 6393 5779
 
 ## 内容责任
 
