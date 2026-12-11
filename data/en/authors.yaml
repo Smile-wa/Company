@@ -1,12 +1,12 @@
 Chen Shuo:
   role: "Equipment Advisor"
-  image: images/blog-survey.png
-  bio: "Writes about machine selection, rental costs and jobsite matching."
+  image: images/brick-machine.png
+  bio: "Writes about machine selection, installation costs and production site matching."
 Wu Jianping:
   role: "Service Engineer"
-  image: images/blog-maintenance.png
+  image: images/concrete-mixer.png
   bio: "Writes about hydraulic systems, service intervals and fault diagnosis."
 He Min:
   role: "Project Manager"
-  image: images/about-studio.png
+  image: images/concrete-mixer.png
   bio: "Writes about site surveys, equipment scheduling and site organisation."

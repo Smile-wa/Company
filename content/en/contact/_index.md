@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "Tell us about your jobsite and equipment needs. An advisor replies within one working day."
+description: "Tell us about your production line and equipment needs. An advisor replies within one working day."
 eyebrow: "Contact"
 lead: "Tell us the site, the machines and the start date. An advisor will reply within one working day and provide a written quote."
 sections:

@@ -1,14 +1,16 @@
-# 恒岳重工官网（Hugo）
+# 鼎盛达机械官网（Hugo）
 
-基于 Hugo 与 `hugo-theme-pico-corp` 构建的建筑机械企业官网，包含中文（默认）和英文两种语言。主题文件已直接纳入仓库，不需要 Git submodule；站点可以整体交给 EdgeOne Pages、Cloudflare Pages 或其他静态托管平台构建。
+基于 Hugo 与 `hugo-theme-pico-corp` 构建的制砖机械企业官网，包含中文（默认）和英文两种语言。公司主营砖机生产、销售、安装，以及配套耗材的生产与销售。主题文件已直接纳入仓库，不需要 Git submodule；站点可以整体交给 EdgeOne Pages、Cloudflare Pages 或其他静态托管平台构建。
 
 ## 站点内容
 
 - 首页：设备展示、服务流程、客户评价、统计数字、常见问题等区块
-- 产品与服务：设备销售、设备租赁、维保配件、工况解决方案
+- 产品与服务：砖机销售、安装服务、售后耗材、工况解决方案
 - 关于我们、联系我们、搜索、分类/标签、法律声明与隐私政策
 - 中文站点位于 `content/zh/`，英文站点位于 `content/en/`
-- 图片和文案均为演示素材，正式发布前请替换 `hugo.toml` 中的公司信息、联系方式以及 `assets/images/` 下的图片
+- 站点 Logo 使用 `static/images/logo.jpg`，页面顶部直接引用该图片
+- 站点配图位于 `assets/images/`，当前使用 `brick-machine.png`（砖机）、`concrete-mixer.png`（搅拌机）和 `brick-baler.png`（砖机打包机）
+- 文案中的联系方式仍为示例信息，正式发布前请替换 `hugo.toml` 中的公司信息、联系方式与客户案例
 
 站点区块大多由数据文件驱动，改文字通常不需要改模板：
 
@@ -35,7 +37,10 @@
 │   └── _partials/
 │       ├── lang-data.html      # 按语言读取 data 文件
 │       └── sections/           # 首页各区块模板
-├── static/                     # 原样复制到输出目录的文件（favicon、参考样式等）
+├── static/                     # 原样复制到输出目录的文件（favicon、IndexNow 密钥等）
+│   └── 68be1779e1982584ab3daa8dd4b60c11.txt  # IndexNow 所有权验证文件
+├── scripts/
+│   └── indexnow_submit.py      # 从 sitemap 提交 URL 到 IndexNow
 ├── themes/
 │   └── hugo-theme-pico-corp/   # 已内置的主题源码
 ├── public/                     # Hugo 构建产物，由构建命令生成，请勿手动编辑
@@ -116,6 +121,46 @@ git push origin main
 - Cloudflare Pages：构建命令 `hugo`，输出目录 `public`
 - GitHub Actions：构建后把 `public/` 作为 Pages 产物上传
 - 自建服务器：执行 `hugo --gc --cleanDestinationDir`，然后把 `public/` 目录发布到 Web 服务器
+
+## 搜索引擎收录
+
+### IndexNow
+
+项目已按 IndexNow 协议在站点根目录放置密钥文件 `static/68be1779e1982584ab3daa8dd4b60c11.txt`，文件名与文件内容一致。部署后访问 `https://你的域名/68be1779e1982584ab3daa8dd4b60c11.txt`，能看到同一串 key 即表示所有权验证通过。
+
+内容更新后，先构建，再提交 URL：
+
+```bash
+python scripts/indexnow_submit.py --site-url https://你的域名
+```
+
+脚本会读取 `public/**/sitemap.xml`，去重后通过 POST 一次性提交给 `https://api.indexnow.org/indexnow`（单次最多 10000 个 URL）。也可以用环境变量传入站点地址：
+
+```bash
+SITE_URL=https://你的域名 python scripts/indexnow_submit.py
+```
+
+如果只需要提交单个页面，也可以直接访问：
+
+```text
+https://api.indexnow.org/indexnow?url=https://你的域名/页面地址/&key=68be1779e1982584ab3daa8dd4b60c11
+```
+
+HTTP 200 表示已接收，首次提交可能返回 202，表示正在验证密钥。
+
+### Google 搜索
+
+站点已启用 Hugo 默认的 `robots.txt` 与 `sitemap.xml`，`robots.txt` 中声明了 Sitemap 地址。部署到 Google Search Console 的步骤：
+
+1. 在 Google Search Console 中添加资源（域名资源或网址前缀资源）。
+2. 选择“HTML 标记”验证方式，复制 Google 给出的验证串（`<meta name="google-site-verification" content="...">` 中 `content` 的值）。
+3. 把验证串填入 `hugo.toml`：
+   - `[params.seo]` 下的 `googleSiteVerification`
+   - `[languages.en.params.seo]` 下的 `googleSiteVerification`（中英文都填同一个值）
+4. 重新构建并部署，然后在 Search Console 中点击“验证”。
+5. 验证通过后，在“站点地图”中提交 `sitemap.xml`。
+
+主题模板会在 `<head>` 中输出对应的 meta 标记；验证串留空时不会输出。
 
 ## 常见问题
 

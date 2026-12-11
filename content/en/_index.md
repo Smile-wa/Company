@@ -1,13 +1,13 @@
 ---
-title: "Hengyue Heavy Machinery"
-description: "Excavators, loaders, rollers and tower cranes — sales, rental, maintenance and jobsite solutions from one team."
+title: "Dingshengda Machinery"
+description: "Dingshengda Machinery produces and sells brick machines, provides installation services, and supplies the consumables that keep brick production lines running."
 sections:
   - type: hero
-    eyebrow: "Shanghai · Construction machinery"
-    title: "Every machine earns its place on site"
-    lead: "Sales, rental and full lifecycle maintenance from one team."
-    image: images/hero.png
-    imageAlt: "Excavator working on an infrastructure site"
+    eyebrow: "Shanghai · Brick machinery"
+    title: "Every brick starts with a stable line"
+    lead: "We produce and sell brick machines, mixers and brick packing machines, install them on site, and supply the consumables that keep them running."
+    image: images/brick-machine.png
+    imageAlt: "Automated brick making line pressing concrete blocks"
   - type: services
   - type: about
   - type: stats

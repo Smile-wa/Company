@@ -1,12 +1,12 @@
 陈硕:
   role: "设备顾问"
-  image: images/blog-survey.png
-  bio: "写关于设备选型、租赁成本与工况匹配的文章。"
+  image: images/brick-machine.png
+  bio: "写关于设备选型、安装成本与工况匹配的文章。"
 吴建平:
   role: "服务工程师"
-  image: images/blog-maintenance.png
+  image: images/concrete-mixer.png
   bio: "写关于液压系统、保养周期与现场故障判断的文章。"
 何敏:
   role: "项目经理"
-  image: images/about-studio.png
-  bio: "写关于现场踏勘、设备调度与施工组织的文章。"
+  image: images/concrete-mixer.png
+  bio: "写关于现场踏勘、设备调度与产线组织的文章。"

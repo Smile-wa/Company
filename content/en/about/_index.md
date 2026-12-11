@@ -1,23 +1,23 @@
 ---
-title: "About Hengyue"
-description: "Sixteen years of construction machinery service, with our own workshops and spare-parts warehouses."
+title: "About Dingshengda"
+description: "Sixteen years of brick machinery service, with our own workshops and consumables warehouses."
 eyebrow: "About us"
-lead: "We started with three used excavators. Today we manage more than 1,200 machines, but the principle has not changed: machines must keep running on site."
+lead: "We started with three used brick machines. Today we manage more than 1,200 machines, but the principle has not changed: machines must keep running on site."
 sections:
   - type: about
     title: "Why we exist"
     lead: "Our clients buy uptime, not just a machine."
-    image: images/about-studio.png
+    image: images/concrete-mixer.png
     imageAlt: "Engineers inspecting a machine in the workshop"
     body: |
-      Hengyue was founded in 2009 in Pudong, Shanghai, supplying equipment to a municipal pipeline project. The client asked for one thing: when a machine breaks, someone must come and fix it.
+      Dingshengda was founded in 2009 in Pudong, Shanghai, supplying equipment to a municipal pipeline project. The client asked for one thing: when a machine breaks, someone must come and fix it.
 
-      That request shaped the company. We built our own workshop, spare-parts inventory and service engineers before building our sales operation. Long after handover, we are still the people our clients see on site.
+      That request shaped the company. We built our own workshop, consumables inventory and service engineers before building our sales operation. Long after handover, we are still the people our clients see on site.
     points:
       - title: "Mission"
         text: "Let contractors focus on the work, not on machine downtime."
       - title: "Service before sales"
-        text: "We do not push a new machine when the old one can be repaired, or a purchase when three months of rental will do."
+        text: "We do not push a new machine when the old one can be repaired, or a purchase when three months of installation will do."
       - title: "Local responsibility"
         text: "Each service point is run by local engineers who can make decisions without going back to head office."
   - type: values

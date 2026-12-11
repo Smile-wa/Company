@@ -1,56 +1,56 @@
 ---
-title: "Maintenance & Parts"
+title: "Consumables"
 weight: 30
 icon: "shield"
-image: "images/blog-maintenance.png"
-imageAlt: "Technician inspecting hydraulic hoses"
-description: "On-site repair, planned servicing, spare parts and machine health records that keep availability high."
+image: "images/concrete-mixer.png"
+imageAlt: "Mixer and batching system feeding a brick production line"
+description: "Production and supply of brick machine moulds, belts, hydraulic oil, filters and vibration components, with consumables lists built around each machine."
 eyebrow: "Products & Service"
-lead: "A machine down for a day tightens the whole programme. We put engineers close to the site instead of waiting for a fault report."
-summary: "Service contracts, breakdown response, spare parts and health records for earthmoving and lifting equipment."
+lead: "Consumables are not an afterthought. They decide finished-brick quality and how often the line stops. We build a consumables list around each machine and brick type, and keep common items in stock."
+summary: "Production and supply of moulds, wear parts, hydraulic oils and conveyor components."
 highlights:
-  - "4 hours on site in the city, 24 hours nationally"
-  - "Shanghai and Chengdu warehouses, common parts shipped same day"
-  - "A searchable service record for every machine"
-engagement: "Annual per-machine service contracts or call-out repairs."
-timeline: "Servicing scheduled by machine hours; breakdowns answered by severity."
+  - "Moulds and wear parts matched to the machine and brick type"
+  - "Common consumables kept in stock to shorten waiting time"
+  - "Genuine and value alternatives quoted side by side"
+engagement: "Annual supply agreements against a consumables list, or one-off purchases."
+timeline: "Common consumables shipped in 1–2 days; custom moulds scheduled against drawings."
 stack:
-  - Engine systems
-  - Hydraulic systems
-  - Undercarriage
-  - Electrical systems
-  - Structural inspection
-  - Attachments
+  - Forming moulds and mould boxes
+  - Conveyor belts and rollers
+  - Vibration tables and bearing assemblies
+  - Hydraulic oil and filters
+  - Cylinder seals
+  - Mixer liners and paddles
 benefits:
-  - title: "Planned, not reactive"
-    text: "Service reminders follow hours and conditions. Filters and oils are ready in advance, avoiding unplanned stops."
-  - title: "Parts without a week's wait"
-    text: "Filters, seals, hoses and wear parts are stocked. For special parts we quote a genuine and an alternative option."
-  - title: "Engineers across brands"
-    text: "Our team covers major domestic and imported models, so you do not need a different repair shop for each machine."
-  - title: "Every repair is recorded"
-    text: "Cause, replaced parts and hours are written into the machine record, useful for resale or internal cost allocation."
+  - title: "Moulds selected by brick type"
+    text: "Standard bricks, hollow blocks and paving blocks need different steel and clearances. We match the drawing rather than relying on a generic model number."
+  - title: "The consumables list follows the machine"
+    text: "Handover includes a wear-parts list and replacement intervals, so you know what to stock and when to change it."
+  - title: "Changes are recorded"
+    text: "Each replacement records date, cause and batch, making it easier to trace finished-brick quality variations."
+  - title: "Two budgets, both clear"
+    text: "We recommend genuine parts for critical components and offer alternatives for general consumables, with both costs visible."
 process:
-  - title: "Build the record"
-    text: "Model, hours, service history and current condition."
+  - title: "Build the consumables record"
+    text: "Register machine model, brick type, part numbers and replacement intervals."
     duration: "1 week"
-  - title: "Plan servicing"
-    text: "Service points and parts list based on working conditions."
+  - title: "Plan stock"
+    text: "Estimate annual use from capacity and shift pattern."
     duration: "1 week"
-  - title: "Execute and record"
-    text: "On-site or workshop servicing, synced to the machine record."
+  - title: "Supply and replace"
+    text: "Ship to plan, with on-site replacement when needed."
     duration: "As scheduled"
-  - title: "Fault response"
-    text: "Dispatch by severity, with a backup machine when needed."
-    duration: "4–24 hours"
+  - title: "Quality tracking"
+    text: "Track consumables batches against finished-brick rate."
+    duration: "Ongoing"
 deliverables:
-  - "Machine health record"
-  - "Annual service plan"
-  - "Work orders and replaced-parts list"
-  - "Spare-parts price list"
-  - "Fault analysis and prevention advice"
+  - "Consumables model and drawing list"
+  - "Annual stocking plan"
+  - "Replacement records and batch traceability"
+  - "Consumables price list"
+  - "Finished-brick rate and consumable wear analysis"
 ---
 
-Most machine failures are not sudden. High oil temperature, overdue filters and a fitting that keeps weeping are signals that appeared weeks earlier. The problem is that nobody connected them.
+Most brick machine failures are not sudden. High oil temperature, overdue filters and excessive mould wear are signals that appeared weeks earlier. The problem is that nobody connected them.
 
-Much of our work is turning those signals into a service order before they become a breakdown.
+Much of our work is turning those signals into an executable consumables replacement plan.

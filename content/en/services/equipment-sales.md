@@ -1,60 +1,60 @@
 ---
-title: "Equipment Sales"
+title: "Brick Machine Sales"
 weight: 10
 icon: "layers"
-image: "images/blog-fleet.png"
-imageAlt: "Construction machines parked in a fleet yard"
-description: "Authorised new machines and inspected used machines, with financing, trade-in and operator training."
+image: "images/brick-machine.png"
+imageAlt: "Automated brick making line pressing concrete blocks"
+description: "Production and sales of automatic brick machines, concrete mixers and brick packing machines, configured around your capacity and site."
 eyebrow: "Products & Service"
-lead: "From 6-tonne compact excavators to 40-tonne machines, matched to the job rather than to our stock list."
-summary: "New and used machine sales, financing, trade-in and handover training."
+lead: "From a single machine to a complete brick production line, configured around your output target and site conditions rather than our stock list."
+summary: "Brick machine production and sales, line configuration, acceptance and operator training."
 highlights:
-  - "Authorised dealer channel with traceable warranty"
-  - "Used machines with a 128-point inspection report"
-  - "Instalments and trade-in valuation available"
-engagement: "Single machines or fleet orders, with price, warranty and delivery date in writing."
-timeline: "Standard models on site within 2 weeks; special builds 6–10 weeks."
+  - "Own production and assembly workshop with traceable quality"
+  - "Machine recommendations based on hourly output and site dimensions"
+  - "Machines, production lines and consumables sourced from one team"
+engagement: "Single machines or complete lines, with price, warranty and delivery date in writing."
+timeline: "Standard machines delivered within 2 weeks; custom lines 6–10 weeks."
 stack:
-  - Excavators
-  - Wheel loaders
-  - Rollers
-  - Tower cranes
-  - Hydraulic breakers
-  - Quick-coupler attachments
+  - Fully automatic hydraulic brick machine
+  - Concrete batching mixer
+  - Automatic brick packing machine
+  - Board feeder and palletiser
+  - Batching and conveying system
+  - Consumables
 benefits:
-  - title: "Matched to the job"
-    text: "We look at volume, working radius, schedule and site constraints before recommending a model. One idle machine costs more than a better negotiation."
-  - title: "Used machines with a report"
-    text: "Engine, hydraulics, undercarriage and hour records are documented. We would not recommend a machine whose report you cannot read."
+  - title: "Matched to output, not to a power table"
+    text: "We first calculate blocks per hour and the line length your site can accommodate, then decide the machine and automation level."
+  - title: "One team for the whole line"
+    text: "Brick machine, mixer, board feeder, packer and consumables are configured together so no station waits for another."
   - title: "Payments follow the project"
-    text: "Quarterly or work-volume instalments, with the assessed value of your old machine offsetting the deposit."
-  - title: "Handover is more than delivery"
-    text: "Operator training, a service schedule and a first-fitment parts list are included so your team can start safely on day one."
+    text: "Payment milestones can follow project progress, with the assessed value of an old line offsetting the deposit."
+  - title: "Handover includes training"
+    text: "Installation, operator training, a service schedule and a first-load consumables list are included so your team can start on day one."
 process:
-  - title: "Job discussion"
-    text: "Workload, site conditions, schedule and operators become a written requirements list."
+  - title: "Requirements discussion"
+    text: "Output target, brick type, site dimensions and budget become a written requirements list."
     duration: "1–2 days"
-  - title: "Matching and quotation"
-    text: "Two or three configurations with the cost and output of each explained."
+  - title: "Proposal and quotation"
+    text: "Two or three line configurations with cost and output explained for each."
     duration: "2–3 days"
-  - title: "Contract and delivery"
-    text: "Model, warranty and delivery date agreed; acceptance and training completed."
+  - title: "Production and delivery"
+    text: "Configuration, warranty and delivery date agreed; factory acceptance completed."
     duration: "From 2 weeks"
-  - title: "Follow-up"
-    text: "Two visits in the first month to confirm the machine is settling in."
+  - title: "Installation and follow-up"
+    text: "On-site installation and commissioning, with two visits in the first month."
     duration: "Ongoing"
 deliverables:
   - "Machine and certificate of conformity"
-  - "Used-machine inspection report where applicable"
+  - "Line layout and foundation drawings"
   - "Operator training record"
-  - "Service interval and wear-parts list"
+  - "Wear-parts and consumables list"
   - "Warranty terms and service contact"
 ---
 
-The most common mistake when buying a machine is treating maximum power as the right choice. In a confined site, two 8-tonne units may beat one 20-tonne unit; on continuous earthmoving, fuel use and service intervals matter more than purchase price.
+The most common mistake when buying a brick machine is treating single-machine output as line output. If mixing, board feeding, forming or packing cannot keep up, the number on the datasheet never becomes real production.
 
-We put that reasoning in the quotation instead of leaving you to carry it.
+We put that reasoning into the proposal instead of leaving you to carry it.
 
 {{< callout title="One question before ordering" >}}
-How many hours does your machine actually work each day? If the answer is under four, rental is usually cheaper. We do both businesses, so we do not need to sell you a machine to say it.
+How many hours does your line actually run each day? If the answer is under four, a high-capacity brick machine is usually not good value. We will do the maths against your real shift pattern.
 {{< /callout >}}

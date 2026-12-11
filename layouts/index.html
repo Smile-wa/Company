@@ -38,7 +38,7 @@
       <p>{{ $t.about.lead }}</p>
     </div>
     <div class="ref-about-grid">
-      {{ $aboutImg := resources.Get "images/about-studio.png" }}
+      {{ $aboutImg := resources.Get "images/concrete-mixer.png" }}
       <div class="ref-about-img"><img src="{{ $aboutImg.RelPermalink }}" alt="{{ $t.about.heading }}" /></div>
       <div class="ref-about-text">
         <h3>{{ $t.about.heading }}</h3>
@@ -63,7 +63,7 @@
     <div class="ref-card-grid ref-grid-4">
       {{ $services := site.GetPage "section" "services" }}
       {{ range $services.Pages }}
-      {{ $img := resources.Get (default "images/hero.png" .Params.image) }}
+      {{ $img := resources.Get (default "images/brick-machine.png" .Params.image) }}
       <article class="ref-card">
         <a class="ref-card-img" href="{{ .RelPermalink }}"><img src="{{ $img.RelPermalink }}" alt="{{ default .Title .Params.imageAlt }}" /></a>
         <div class="ref-card-body">
@@ -86,7 +86,7 @@
       <p>{{ $t.gallery.lead }}</p>
     </div>
     <div class="ref-gallery-grid">
-      {{ range $i, $name := slice "images/gallery-a.png" "images/gallery-b.png" "images/gallery-c.png" }}
+      {{ range $i, $name := slice "images/brick-machine.png" "images/concrete-mixer.png" "images/brick-baler.png" }}
       {{ $img := resources.Get $name }}
       <figure class="ref-gallery-item">
         <img src="{{ $img.RelPermalink }}" alt="{{ index $t.gallery.captions $i }}" />

@@ -1,12 +1,12 @@
 # ---------------------------------------------------------------------------
-# 恒岳重工 · 建筑机械企业官网
+# 鼎盛达机械 · 制砖机械企业官网
 # 主题：hugo-theme-pico-corp
 # 构建：hugo.exe（在本文件所在目录运行 hugo --gc --cleanDestinationDir）
 # 部署前请把 baseURL 改成真实域名。
 # ---------------------------------------------------------------------------
 
 baseURL = '/'
-title = '恒岳重工'
+title = '鼎盛达机械'
 theme = 'hugo-theme-pico-corp'
 defaultContentLanguage = 'zh-cn'
 locale = 'zh-CN'
@@ -70,25 +70,25 @@ capitalizeListTitles = false
   weight = 50
 
 [[menu.footer]]
-  name = '设备销售'
+  name = '砖机销售'
   pageRef = '/services/equipment-sales'
   weight = 10
   [menu.footer.params]
     group = '产品与服务'
 [[menu.footer]]
-  name = '设备租赁'
+  name = '安装服务'
   pageRef = '/services/equipment-rental'
   weight = 20
   [menu.footer.params]
     group = '产品与服务'
 [[menu.footer]]
-  name = '维保与配件'
+  name = '配套耗材'
   pageRef = '/services/maintenance-parts'
   weight = 30
   [menu.footer.params]
     group = '产品与服务'
 [[menu.footer]]
-  name = '施工解决方案'
+  name = '生产线解决方案'
   pageRef = '/services/solutions'
   weight = 40
   [menu.footer.params]
@@ -120,12 +120,12 @@ capitalizeListTitles = false
 # ---------------------------------------------------------------------------
 
 [params]
-  description = '恒岳重工专注于挖掘机、装载机、压路机、塔式起重机等建筑机械的销售、租赁与全生命周期服务，为基建、市政与矿山客户提供可靠的设备解决方案。'
-  companyName = '恒岳重工'
-  legalName = '恒岳工程机械有限公司'
+  description = '鼎盛达机械专注于砖机生产、销售与安装，以及配套耗材的生产和销售，为制砖企业提供整线配置与持续服务。'
+  companyName = '鼎盛达机械'
+  legalName = '鼎盛达机械有限公司'
   tagline = '装备每一处正在生长的地方'
   founded = 2009
-  email = 'sales@hengyue-machinery.example'
+  email = 'sales@dingshengda-machinery.example'
   phone = '+86 21 5877 9000'
   phoneHref = '+862158779000'
   vatId = '91310115MA1HXXXXXX'
@@ -140,7 +140,7 @@ capitalizeListTitles = false
   logoDark = ''
   favicon = '/favicon.svg'
   appleTouchIcon = '/apple-touch-icon.png'
-  ogImage = 'images/og-default.png'
+  ogImage = 'images/brick-machine.png'
 
   defaultScheme = 'system'
   showSchemeToggle = true
@@ -163,19 +163,19 @@ capitalizeListTitles = false
 
   [params.announcement]
     enabled = false
-    text = '春季设备租赁季：全系列挖掘机租赁享 8 折，含首月保养。'
+    text = '春季安装服务季：全系列砖机安装享 8 折，含首月保养。'
     linkLabel = '咨询设备顾问'
     linkURL = '/contact/'
 
   [params.cta]
     eyebrow = '下一步'
-    title = '告诉我们你的工况'
-    text = '机型选型、租赁周期还是维保方案？一次沟通就能得到清晰建议，并提供书面报价。'
+    title = '告诉我们你的产能目标'
+    text = '机型选型、安装周期还是耗材方案？一次沟通就能得到清晰建议，并提供书面报价。'
     primaryLabel = '联系设备顾问'
     primaryURL = '/contact/'
 
   [params.footer]
-    text = '从土方到路面，从设备销售到全生命周期维保。十六年只做一件事：让设备在现场可靠运转。'
+    text = '从砖机生产、销售、安装，到配套耗材供应。十六年只做一件事：让制砖产线在现场稳定出料。'
     note = '本站为演示站点，图片为示意素材，客户名称与数据仅作展示，正式发布前请替换。'
 
   [params.seo]
@@ -183,6 +183,8 @@ capitalizeListTitles = false
     twitterSite = ''
     twitterCreator = ''
     organizationType = 'Corporation'
+    # Google Search Console 验证串：从 GSC 复制后填入，留空则不输出
+    googleSiteVerification = ''
 
   [params.analytics]
     plausibleDomain = ''
@@ -197,7 +199,7 @@ capitalizeListTitles = false
   [[params.social]]
     name = '销售邮箱'
     icon = 'mail'
-    url = 'mailto:sales@hengyue-machinery.example'
+    url = 'mailto:sales@dingshengda-machinery.example'
   [[params.social]]
     name = '联系电话'
     icon = 'phone'
@@ -224,11 +226,11 @@ capitalizeListTitles = false
     contentDir = 'content/en'
     timeZone = 'Asia/Shanghai'
     [languages.en.params]
-      description = 'Hengyue Heavy Machinery supplies excavators, wheel loaders, rollers and tower cranes, with sales, rental, maintenance and jobsite solutions for infrastructure contractors.'
-      companyName = 'Hengyue Heavy Machinery'
-      legalName = 'Hengyue Construction Machinery Co., Ltd.'
+      description = 'Dingshengda Machinery produces and sells brick machines, provides installation services, and supplies the consumables that keep brick production lines running.'
+      companyName = 'Dingshengda Machinery'
+      legalName = 'Dingshengda Machinery Co., Ltd.'
       tagline = 'Equipping every place that is growing'
-      email = 'sales@hengyue-machinery.example'
+      email = 'sales@dingshengda-machinery.example'
       phone = '+86 21 5877 9000'
       phoneHref = '+862158779000'
       openingHours = 'Mon–Sat 08:00–18:00 (Beijing time)'
@@ -247,22 +249,23 @@ capitalizeListTitles = false
         enabled = false
       [languages.en.params.cta]
         eyebrow = 'Next step'
-        title = 'Tell us about your jobsite'
-        text = 'Machine selection, rental terms or maintenance planning? One conversation gives you a clear answer and a written quote.'
+        title = 'Tell us about your production line'
+        text = 'Machine selection, installation terms or consumables planning? One conversation gives you a clear answer and a written quote.'
         primaryLabel = 'Talk to an advisor'
         primaryURL = '/en/contact/'
-        secondaryLabel = 'See our projects'
-        secondaryURL = '/en/work/'
+        secondaryLabel = 'See our services'
+        secondaryURL = '/en/services/'
       [languages.en.params.footer]
-        text = 'From earthmoving to road paving, from equipment sales to full lifecycle maintenance. Sixteen years focused on one thing: keeping machines running on site.'
+        text = 'From brick machine production and sales to installation and consumables supply. Sixteen years focused on one thing: keeping brick lines producing on site.'
         note = 'This is a demo site. Images and project data are for illustration only.'
       [languages.en.params.seo]
         titleSeparator = '·'
         organizationType = 'Corporation'
+        googleSiteVerification = ''
       [[languages.en.params.social]]
         name = 'Sales email'
         icon = 'mail'
-        url = 'mailto:sales@hengyue-machinery.example'
+        url = 'mailto:sales@dingshengda-machinery.example'
       [[languages.en.params.social]]
         name = 'Phone'
         icon = 'phone'
